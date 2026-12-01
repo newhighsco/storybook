@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.128](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.127...@newhighsco/storybook-preset@10.2.128) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency @storybook/addon-styling-webpack to v3.0.4 ([#3000](https://github.com/newhighsco/storybook/issues/3000)) ([eb62537](https://github.com/newhighsco/storybook/commit/eb62537947838d8e1b62c4064e2f80647230e09f))
+
 ## @newhighsco/storybook-preset [10.2.127](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.126...@newhighsco/storybook-preset@10.2.127) (2026-12-01)
 
 ### Bug Fixes
