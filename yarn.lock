@@ -2835,7 +2835,7 @@ __metadata:
     "@newhighsco/storybook-addon-transpile-modules": "npm:4.0.0"
     "@storybook/addon-a11y": "npm:10.6.9"
     "@storybook/addon-docs": "npm:10.6.9"
-    "@storybook/addon-styling-webpack": "npm:3.0.3"
+    "@storybook/addon-styling-webpack": "npm:3.0.4"
     "@storybook/addon-webpack5-compiler-swc": "npm:4.0.7"
     css-loader: "npm:7.1.5"
     postcss: "npm:8.5.34"
@@ -5028,13 +5028,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-styling-webpack@npm:3.0.3":
-  version: 3.0.3
-  resolution: "@storybook/addon-styling-webpack@npm:3.0.3"
+"@storybook/addon-styling-webpack@npm:3.0.4":
+  version: 3.0.4
+  resolution: "@storybook/addon-styling-webpack@npm:3.0.4"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
+    storybook: ^0.0.0-0 || ^10.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
     webpack: ^5.0.0
-  checksum: 10c0/ebb9dc1e9c82c2667e8bee91d7ef8cf45f13c27c6a2f4b0483b4088e3181a614bafe1fa4eff27870633cb99b74c02ec05e13f904d0cce4a0c2424ae5239968b0
+  checksum: 10c0/c1f008829db11c54df1e3f29ca9048df729eeebb71b825db789d381b5795685f9e4cae468e92b232ef7a096ab33b73df8342c603364e989b2f15d5cffd0fab3b
   languageName: node
   linkType: hard
 
