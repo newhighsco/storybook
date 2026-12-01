@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.129](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.128...@newhighsco/storybook-preset@10.2.129) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update storybook monorepo to v10.6.10 ([#3002](https://github.com/newhighsco/storybook/issues/3002)) ([408ed09](https://github.com/newhighsco/storybook/commit/408ed0927924273431b597d159886ecae41df88e))
+
 ## @newhighsco/storybook-preset [10.2.128](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.127...@newhighsco/storybook-preset@10.2.128) (2026-12-01)
 
 ### Bug Fixes
