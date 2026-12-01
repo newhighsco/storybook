@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.127](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.126...@newhighsco/storybook-preset@10.2.127) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency @storybook/addon-webpack5-compiler-swc to v4.0.7 ([#3001](https://github.com/newhighsco/storybook/issues/3001)) ([dd767eb](https://github.com/newhighsco/storybook/commit/dd767eb530a95ac800a08e94a807b1ec2f2f6ceb))
+
 ## @newhighsco/storybook-preset [10.2.126](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.125...@newhighsco/storybook-preset@10.2.126) (2026-11-27)
 
 ### Bug Fixes
