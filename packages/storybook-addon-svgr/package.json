@@ -43,8 +43,8 @@
     "new-url-loader": "0.1.1"
   },
   "peerDependencies": {
-    "@storybook/react-webpack5": "^10",
-    "storybook": "^10"
+    "@storybook/react-webpack5": "^10 || ^11.0.0",
+    "storybook": "^10 || ^11.0.0"
   },
   "storybook": {
     "displayName": "SVGR",
