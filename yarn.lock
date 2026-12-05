@@ -2218,14 +2218,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify/react@npm:6.0.4":
-  version: 6.0.4
-  resolution: "@iconify/react@npm:6.0.4"
+"@iconify/react@npm:6.0.5":
+  version: 6.0.5
+  resolution: "@iconify/react@npm:6.0.5"
   dependencies:
     "@iconify/types": "npm:^2.0.0"
   peerDependencies:
     react: ">=18.0.0"
-  checksum: 10c0/9c1c7389e8a14156c0a76ca6d696e7223ce2dc6a11d02a46dce805914c32d475a887f09e309f8b30e39a62b05871be96eeec2b5aa5961076af88cc7bfcc4b181
+  checksum: 10c0/f6e277b9a46c31fbdbf439ebb9df6a1752f99bf8de3b273a0153d0557e5b6ec84d655af028ae59966c2b476c89f147e3873edecac8f4f35bf16e712db95cfbc5
   languageName: node
   linkType: hard
 
@@ -2679,19 +2679,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/chipset@npm:7.5.6":
-  version: 7.5.6
-  resolution: "@newhighsco/chipset@npm:7.5.6"
+"@newhighsco/chipset@npm:7.5.7":
+  version: 7.5.7
+  resolution: "@newhighsco/chipset@npm:7.5.7"
   dependencies:
     "@dr.pogodin/react-themes": "npm:1.11.0"
-    "@iconify/react": "npm:6.0.4"
+    "@iconify/react": "npm:6.0.5"
     classnames: "npm:2.5.1"
     react-device-detect: "npm:2.2.3"
     url-join: "npm:6.0.0"
   peerDependencies:
     react: ^19
     react-dom: ^19
-  checksum: 10c0/870952ec599303fdf61ddb991138b2d11605b5e66125fc9cb309ae8ec43d0b0c8bf1ab9bf0fceb66dcda98f47cabccc3f5739caf08148d224ee71dbe7e40dc01
+  checksum: 10c0/b8af9381582cef9ee0544ac9ae4a158988bf846ceb5f9c14211e879e18f4ae303ea13ad0a1d8c37dcf960d861c3a4d2bbfd5b85b44088af9ca1aba9ac817c078
   languageName: node
   linkType: hard
 
@@ -2802,7 +2802,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@newhighsco/storybook-preset@workspace:packages/storybook-preset"
   dependencies:
-    "@newhighsco/chipset": "npm:7.5.6"
+    "@newhighsco/chipset": "npm:7.5.7"
     "@newhighsco/storybook-addon-svgr": "npm:4.0.0"
     "@newhighsco/storybook-addon-transpile-modules": "npm:4.0.0"
     "@storybook/addon-a11y": "npm:10.6.10"
@@ -2827,7 +2827,7 @@ __metadata:
   resolution: "@newhighsco/storybook@workspace:."
   dependencies:
     "@commitlint/cli": "npm:21.3.0"
-    "@newhighsco/chipset": "npm:7.5.6"
+    "@newhighsco/chipset": "npm:7.5.7"
     "@newhighsco/commitlint-config": "npm:1.3.8"
     "@newhighsco/editor-config": "npm:1.2.0"
     "@newhighsco/eslint-config": "npm:7.1.69"
