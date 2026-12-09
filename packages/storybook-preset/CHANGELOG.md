@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.131](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.130...@newhighsco/storybook-preset@10.2.131) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v1.109.0 ([#3016](https://github.com/newhighsco/storybook/issues/3016)) ([fb4d274](https://github.com/newhighsco/storybook/commit/fb4d274300ea38cff0e864ce0e904d586e040bbb))
+
 ## @newhighsco/storybook-preset [10.2.130](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.129...@newhighsco/storybook-preset@10.2.130) (2026-12-05)
 
 ### Bug Fixes
