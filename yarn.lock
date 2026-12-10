@@ -2841,7 +2841,7 @@ __metadata:
     "@swc/core": "npm:1.16.30"
     "@swc/jest": "npm:0.2.39"
     "@types/jest": "npm:30.0.0"
-    chromatic: "npm:18.18.1"
+    chromatic: "npm:18.19.1"
     concurrently: "npm:10.1.0"
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
@@ -7678,9 +7678,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.18.1":
-  version: 18.18.1
-  resolution: "chromatic@npm:18.18.1"
+"chromatic@npm:18.19.1":
+  version: 18.19.1
+  resolution: "chromatic@npm:18.19.1"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -7703,7 +7703,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/7bc118887940e3646738c1ab3a37668aa80cc4bcd652f389caec66dc776206be2b15f5b6d4bff8941c973390fb4d1ad0637963c2af86517e28f76446b126432c
+  checksum: 10c0/e540ab62c5fd79ef04926ac29d18e60813b1c000afd4bf3ee4b914f6a740fbd3746d50a7830951542732705652a0bf4adbee874c3e8ce64640344e17153674c4
   languageName: node
   linkType: hard
 
