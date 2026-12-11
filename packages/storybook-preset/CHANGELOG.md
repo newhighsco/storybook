@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.132](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.131...@newhighsco/storybook-preset@10.2.132) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency postcss to v8.5.35 ([#3021](https://github.com/newhighsco/storybook/issues/3021)) ([09572fb](https://github.com/newhighsco/storybook/commit/09572fb48ed24fecbd9da9973160f4a5b8f08fc3))
+
 ## @newhighsco/storybook-preset [10.2.131](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.130...@newhighsco/storybook-preset@10.2.131) (2026-12-09)
 
 ### Bug Fixes
