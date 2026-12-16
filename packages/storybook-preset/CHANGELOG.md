@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.133](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.132...@newhighsco/storybook-preset@10.2.133) (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/chipset to v7.5.8 ([#3026](https://github.com/newhighsco/storybook/issues/3026)) ([ac59649](https://github.com/newhighsco/storybook/commit/ac59649c5a45f26fdb3a2033557c475692d9f301))
+
 ## @newhighsco/storybook-preset [10.2.132](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.131...@newhighsco/storybook-preset@10.2.132) (2026-12-11)
 
 ### Bug Fixes
