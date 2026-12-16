@@ -2679,19 +2679,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/chipset@npm:7.5.7":
-  version: 7.5.7
-  resolution: "@newhighsco/chipset@npm:7.5.7"
+"@newhighsco/chipset@npm:7.5.8":
+  version: 7.5.8
+  resolution: "@newhighsco/chipset@npm:7.5.8"
   dependencies:
     "@dr.pogodin/react-themes": "npm:1.11.0"
     "@iconify/react": "npm:6.0.5"
     classnames: "npm:2.5.1"
     react-device-detect: "npm:2.2.3"
-    url-join: "npm:6.0.0"
+    url-join: "npm:6.0.1"
   peerDependencies:
     react: ^19
     react-dom: ^19
-  checksum: 10c0/b8af9381582cef9ee0544ac9ae4a158988bf846ceb5f9c14211e879e18f4ae303ea13ad0a1d8c37dcf960d861c3a4d2bbfd5b85b44088af9ca1aba9ac817c078
+  checksum: 10c0/b6401367fa09345c431d9e96b4fac0aa1cf30c7b781470ac5fa79e82bfe5160e6933a13ad60603eb8874dfa37131752d88787e8981ac0f967ac2b71caefb14b3
   languageName: node
   linkType: hard
 
@@ -2802,7 +2802,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@newhighsco/storybook-preset@workspace:packages/storybook-preset"
   dependencies:
-    "@newhighsco/chipset": "npm:7.5.7"
+    "@newhighsco/chipset": "npm:7.5.8"
     "@newhighsco/storybook-addon-svgr": "npm:4.0.0"
     "@newhighsco/storybook-addon-transpile-modules": "npm:4.0.0"
     "@storybook/addon-a11y": "npm:10.6.10"
@@ -2827,7 +2827,7 @@ __metadata:
   resolution: "@newhighsco/storybook@workspace:."
   dependencies:
     "@commitlint/cli": "npm:21.3.0"
-    "@newhighsco/chipset": "npm:7.5.7"
+    "@newhighsco/chipset": "npm:7.5.8"
     "@newhighsco/commitlint-config": "npm:1.3.8"
     "@newhighsco/editor-config": "npm:1.2.0"
     "@newhighsco/eslint-config": "npm:7.1.69"
@@ -18838,10 +18838,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"url-join@npm:6.0.0":
-  version: 6.0.0
-  resolution: "url-join@npm:6.0.0"
-  checksum: 10c0/671c8501119b632e3ed3e84afe7fa2e21f558069ad287261a20be5d42add9387dfa1960e9e841e123ed6887e0774b8f1508c94643815670c4e05c5d0d9eeea17
+"url-join@npm:6.0.1":
+  version: 6.0.1
+  resolution: "url-join@npm:6.0.1"
+  checksum: 10c0/1ee747e8d147842a865c0d80b659a43f8d42bf45aa9d5cc3cda1d7d78a65e07aa04c02121cd664bed0c1d365e506e544c7f585d764eb5d17c3129895376946b3
   languageName: node
   linkType: hard
 
