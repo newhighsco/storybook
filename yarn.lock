@@ -2812,7 +2812,7 @@ __metadata:
     css-loader: "npm:7.1.5"
     postcss: "npm:8.5.35"
     postcss-loader: "npm:8.2.2"
-    sass: "npm:1.109.0"
+    sass: "npm:2.0.1"
     sass-loader: "npm:17.1.1"
     storybook-addon-pseudo-states: "npm:10.6.10"
     style-loader: "npm:4.0.0"
@@ -16736,9 +16736,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:1.109.0":
-  version: 1.109.0
-  resolution: "sass@npm:1.109.0"
+"sass@npm:2.0.1":
+  version: 2.0.1
+  resolution: "sass@npm:2.0.1"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -16749,7 +16749,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/0f646137f6c0055633e823c2546dac0c7fc8cf0d5010ad60c814b48b94eb46a983c252c56116bec0c3a76a96a5534e95c93e56e49ab0deeda28eee1660c43dd6
+  checksum: 10c0/3d00c4c2503f89a98d424a0aa9515cdccd652ca9d91332e337bd6670d4b95b3e2622838dac11344bea755ea7ae2d3af528dae9c291de2fb5e46e2ee4a6fa3097
   languageName: node
   linkType: hard
 
