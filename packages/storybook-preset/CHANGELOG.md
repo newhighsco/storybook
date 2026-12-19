@@ -1,3 +1,9 @@
+## @newhighsco/storybook-preset [10.2.138](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.137...@newhighsco/storybook-preset@10.2.138) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency sass-loader to v17.2.0 ([#3038](https://github.com/newhighsco/storybook/issues/3038)) ([ccc3384](https://github.com/newhighsco/storybook/commit/ccc3384834402e4029d3ee1fdf97c9c147d9d35d))
+
 ## @newhighsco/storybook-preset [10.2.137](https://github.com/newhighsco/storybook/compare/@newhighsco/storybook-preset@10.2.136...@newhighsco/storybook-preset@10.2.137) (2026-12-19)
 
 ### Bug Fixes
