@@ -42,7 +42,7 @@
     "@newhighsco/editor-config": "1.2.0",
     "@newhighsco/eslint-config": "7.1.69",
     "@newhighsco/prettier-config": "2.3.19",
-    "@newhighsco/release-config": "1.5.12",
+    "@newhighsco/release-config": "1.5.16",
     "@newhighsco/stylelint-config": "5.0.0",
     "@newhighsco/ts-config": "1.2.3",
     "@newhighsco/yarn-plugin-preset": "1.1.4",
@@ -66,9 +66,6 @@
     "tsdown": "0.23.11",
     "typescript": "6.0.3",
     "webpack": "5.114.1"
-  },
-  "resolutions": {
-    "conventional-changelog-conventionalcommits": "9.3.1"
   },
   "commitlint": {
     "extends": [
