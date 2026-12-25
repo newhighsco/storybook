@@ -65,7 +65,7 @@
     "stylelint": "18.3.0",
     "tsdown": "0.23.12",
     "typescript": "6.0.3",
-    "webpack": "5.114.3"
+    "webpack": "5.114.4"
   },
   "commitlint": {
     "extends": [
