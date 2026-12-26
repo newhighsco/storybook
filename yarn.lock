@@ -2843,7 +2843,7 @@ __metadata:
     semantic-release: "npm:26.0.3"
     storybook: "npm:10.6.11"
     stylelint: "npm:18.3.0"
-    tsdown: "npm:0.23.12"
+    tsdown: "npm:0.23.13"
     typescript: "npm:6.0.3"
     webpack: "npm:5.114.4"
   languageName: unknown
@@ -17135,10 +17135,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.0.0, tinyexec@npm:^1.5.1":
-  version: 1.5.1
-  resolution: "tinyexec@npm:1.5.1"
-  checksum: 10c0/829036d0a65f886b24566a4b4cffdf0c2338d3728d185393a9e408b737d66f783367c9d6250de9c532516e6c4f2051fc8f0b560e693ce9d7a5cd934fbca1ef89
+"tinyexec@npm:^1.0.0, tinyexec@npm:^1.6.0":
+  version: 1.6.0
+  resolution: "tinyexec@npm:1.6.0"
+  checksum: 10c0/cd9b07f8a620e7bca73baf5afb4bbddb3e8c8472de52d80340f7e2fd2f52d63b1f8e0d2960e9756f246692bbcbb2afae5ab094192c527f8b6e9129ba9a65125c
   languageName: node
   linkType: hard
 
@@ -17272,9 +17272,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsdown@npm:0.23.12":
-  version: 0.23.12
-  resolution: "tsdown@npm:0.23.12"
+"tsdown@npm:0.23.13":
+  version: 0.23.13
+  resolution: "tsdown@npm:0.23.13"
   dependencies:
     cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
@@ -17285,15 +17285,15 @@ __metadata:
     picomatch: "npm:^4.0.7"
     rolldown: "npm:~1.6.0"
     rolldown-plugin-dts: "npm:^0.31.3"
-    tinyexec: "npm:^1.5.1"
+    tinyexec: "npm:^1.6.0"
     tinyglobby: "npm:^0.2.17"
     tinyps: "npm:^0.5.2"
     unconfig-core: "npm:^7.5.0"
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.12
-    "@tsdown/exe": 0.23.12
+    "@tsdown/css": 0.23.13
+    "@tsdown/exe": 0.23.13
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -17321,7 +17321,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10c0/e0883ada66b4b773ade0a22ece65f06b1ec275f67c4d3b324c6b3d24eef83c7e860b9d70f3b7137d3276fe862635c22df2cb702766771bcc35d79cb6f5c91962
+  checksum: 10c0/e4dffead6aa37ec7332dc84fcb18386ce14812f194b00fe73512312393c2ea51022ecaebb2cf0fe550eb53e15a538d2331ac5cb560395518df08a9907a4e0577
   languageName: node
   linkType: hard
 
